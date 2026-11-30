@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 14" width="880" height="14" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="silkBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d6b87c" stop-opacity="0" />
+      <stop offset="45%" stop-color="#e4e4e7" stop-opacity="0.65" />
+      <stop offset="55%" stop-color="#d6b87c" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#d6b87c" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="ruleClip">
+      <rect x="0" y="6.5" width="880" height="1" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ruleClip)">
+    <rect x="0" y="6.5" width="880" height="1" fill="#27272a" />
+    <rect x="-220" y="6.5" width="220" height="1" fill="url(#silkBeam)">
+      <animate attributeName="x" values="-220;880" dur="7.5s" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.2 1" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
