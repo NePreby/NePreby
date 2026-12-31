@@ -31,6 +31,6 @@ IT student and software developer based in Vietnam, open to **Internship, Freshe
 ### Contact
 
 <p>
-  <a href="mailto:quochao.dev@gmail.com"><img src="https://img.shields.io/badge/Email-quochao.dev%40gmail.com-12141a?style=for-the-badge&logo=gmail&logoColor=d6b87c&labelColor=1c1e24" alt="Email" /></a>
+  <a href="mailto:nqh365@gmail.com"><img src="https://img.shields.io/badge/Email-nqh365%40gmail.com-12141a?style=for-the-badge&logo=gmail&logoColor=d6b87c&labelColor=1c1e24" alt="Email" /></a>
   <a href="https://t.me/nepreby"><img src="https://img.shields.io/badge/Telegram-@nepreby-12141a?style=for-the-badge&logo=telegram&logoColor=d6b87c&labelColor=1c1e24" alt="Telegram" /></a>
 </p>
