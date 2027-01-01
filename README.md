@@ -1,36 +1,23 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="Nguyễn Quốc Hảo — Software Developer" width="100%" />
-</div>
-
-<br/>
-
-IT student and software developer based in Vietnam, open to **Internship, Fresher, and Junior** opportunities in Web and Backend engineering. Focused on writing clean interfaces, maintainable server logic, and well-structured databases.
-
-<div align="center">
-  <img src="./assets/rule.svg" alt="" width="100%" />
-</div>
-
-### Capabilities & Stack
-
-<div align="center">
-  <img src="./assets/stack.svg" alt="HTML5, CSS3, JavaScript, PHP, Python, MySQL, MongoDB, C, C++" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/rule.svg" alt="" width="100%" />
-</div>
-
-### Selected Work
-
-- **[Flow-Studio](https://github.com/NePreby/Flow-Studio)** — Web interface and CLI workflow runner (`Python`, `HTML5`, `CSS3`, `JavaScript`).
-- **[HELPDESK.AI](https://github.com/riteshbonthalakoti/HELPDESK.AI/pulls?q=is%3Apr+author%3ANePreby+is%3Amerged)** — 7 merged open-source pull requests covering frontend UI components, validation, and backend fixes (`Python`, `React`, `TypeScript`).
-- **[solana-validator-ordering-research](https://github.com/NePreby/solana-validator-ordering-research)** — Data collection and RPC analysis scripts (`Python`).
-
-### Contact
-
-<p>
-  <a href="mailto:nqh365@gmail.com"><img src="https://img.shields.io/badge/Email-nqh365%40gmail.com-12141a?style=for-the-badge&logo=gmail&logoColor=d6b87c&labelColor=1c1e24" alt="Email" /></a>
-  <a href="https://t.me/nepreby"><img src="https://img.shields.io/badge/Telegram-@nepreby-12141a?style=for-the-badge&logo=telegram&logoColor=d6b87c&labelColor=1c1e24" alt="Telegram" /></a>
+<p align="center">
+  <img src="./assets/full-stack.svg" alt="Nguyễn Quốc Hảo — Full-Stack Developer" width="100%" />
 </p>
+
+I’m a final-year IT student in Vietnam building web and mobile apps with **TypeScript, React, and NestJS**. I’m open to **full-stack internships and junior developer roles**.
+
+[nqh365@gmail.com](mailto:nqh365@gmail.com) &nbsp;·&nbsp; [Telegram](https://t.me/nepreby)
+
+### Selected projects
+
+**[Hotel Manager](https://github.com/NePreby/Hotel-Manager)** &nbsp; `PHP` `MySQL`<br>
+I built a room booking system with VNPAY sandbox payments and a dashboard for managing reservations, room assignments, and housekeeping.
+
+**[Flow Studio](https://github.com/NePreby/Flow-Studio)** &nbsp; `Python` `FastAPI` `JavaScript`<br>
+Users can generate images and videos with Google Flow from a browser or the command line. The web app includes a gallery for browsing and downloading results.
+
+**[Solana transaction ordering](https://github.com/NePreby/solana-validator-ordering-research)** &nbsp; `Python` `Docker`<br>
+I compared how three Solana validator clients order transactions within a block. [Read the methods and findings](https://github.com/NePreby/solana-validator-ordering-research/blob/main/REPORT.md).
+
+### Internship highlights
+
+- Prevented double bookings on a mentoring platform with a conditional update in PostgreSQL. A single transaction reserves the time slot and debits the user’s wallet.
+- Helped build Android and iOS apps with React and Capacitor. Automated builds with Codemagic and distributed iOS betas through TestFlight.
