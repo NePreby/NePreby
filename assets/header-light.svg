@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 216" width="880" height="216" role="img" aria-label="Nguyễn Quốc Hảo - Full-Stack Developer">
+  <defs>
+    <clipPath id="hd-light-clip">
+      <rect width="880" height="216" rx="12" />
+    </clipPath>
+
+    <radialGradient id="hd-light-champagne" cx="85%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#9e7b3b" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#57534e" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#fafaf9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="hd-light-left" cx="10%" cy="85%" r="48%">
+      <stop offset="0%" stop-color="#d6c7aa" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#fafaf9" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="hd-light-silk1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6d3d1" stop-opacity="0" />
+      <stop offset="40%" stop-color="#b48d48" stop-opacity="0.48" />
+      <stop offset="75%" stop-color="#78716c" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#d6d3d1" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="hd-light-silk2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d6d3d1" stop-opacity="0" />
+      <stop offset="45%" stop-color="#a8a29e" stop-opacity="0.30" />
+      <stop offset="80%" stop-color="#b48d48" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#d6d3d1" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="hd-light-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d6b87c" stop-opacity="0" />
+      <stop offset="50%" stop-color="#d6b87c" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#d6b87c" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="hd-light-maskgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="28%" stop-color="#ffffff" />
+      <stop offset="88%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <mask id="hd-light-mask">
+      <rect x="460" y="0" width="420" height="216" fill="url(#hd-light-maskgrad)" />
+    </mask>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sheen { animation: sheenPass 10s ease-in-out infinite; }
+      @keyframes sheenPass {
+        0% { transform: translateX(-340px) skewX(-22deg); }
+        45%, 100% { transform: translateX(1160px) skewX(-22deg); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hd-light-clip)">
+    <rect width="880" height="216" fill="#fafaf9" />
+    <rect width="880" height="216" fill="url(#hd-light-champagne)" />
+    <rect width="880" height="216" fill="url(#hd-light-left)" />
+    <rect x="0" y="0" width="260" height="216" fill="url(#hd-light-sheen)" class="sheen" />
+
+    <!-- Animated Silk Ribbons (Right Editorial Motif) -->
+    <g mask="url(#hd-light-mask)" fill="none" stroke-linecap="round">
+      <path id="hd-light-primary" stroke="url(#hd-light-silk1)" stroke-width="1.25" d="M 460 175 C 580 120, 720 205, 890 65">
+        <animate attributeName="d" values="M 460 175 C 580 120, 720 205, 890 65; M 460 145 C 595 190, 710 70, 890 105; M 460 175 C 580 120, 720 205, 890 65" dur="12s" repeatCount="indefinite" />
+      </path>
+      <circle r="4.5" fill="#9e7b3b" stroke="none" opacity="0">
+        <animateMotion dur="9s" begin="0s" repeatCount="indefinite">
+          <mpath href="#hd-light-primary" xlink:href="#hd-light-primary" />
+        </animateMotion>
+        <animate attributeName="opacity" values="0;0.22;0.22;0" keyTimes="0;0.15;0.85;1" dur="9s" begin="0s" repeatCount="indefinite" />
+      </circle>
+      <circle r="1.7" fill="#7c5e28" stroke="none" opacity="0">
+        <animateMotion dur="9s" begin="0s" repeatCount="indefinite">
+          <mpath href="#hd-light-primary" xlink:href="#hd-light-primary" />
+        </animateMotion>
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.15;0.85;1" dur="9s" begin="0s" repeatCount="indefinite" />
+      </circle>
+      <path stroke="url(#hd-light-silk2)" stroke-width="1" d="M 460 155 C 590 95, 730 185, 890 45">
+        <animate attributeName="d" values="M 460 155 C 590 95, 730 185, 890 45; M 460 125 C 605 170, 720 55, 890 85; M 460 155 C 590 95, 730 185, 890 45" dur="12s" begin="-1.5s" repeatCount="indefinite" />
+      </path>
+      <path stroke="url(#hd-light-silk1)" stroke-width="0.9" d="M 460 135 C 600 72, 740 165, 890 25">
+        <animate attributeName="d" values="M 460 135 C 600 72, 740 165, 890 25; M 460 105 C 615 150, 730 40, 890 65; M 460 135 C 600 72, 740 165, 890 25" dur="12s" begin="-3s" repeatCount="indefinite" />
+      </path>
+      <path stroke="url(#hd-light-silk2)" stroke-width="0.85" d="M 460 195 C 570 145, 710 220, 890 90">
+        <animate attributeName="d" values="M 460 195 C 570 145, 710 220, 890 90; M 460 165 C 585 210, 700 95, 890 130; M 460 195 C 570 145, 710 220, 890 90" dur="12s" begin="-4.5s" repeatCount="indefinite" />
+      </path>
+      <path stroke="url(#hd-light-silk1)" stroke-width="0.75" d="M 460 115 C 610 52, 745 145, 890 10">
+        <animate attributeName="d" values="M 460 115 C 610 52, 745 145, 890 10; M 460 85 C 625 130, 740 25, 890 45; M 460 115 C 610 52, 745 145, 890 10" dur="12s" begin="-6s" repeatCount="indefinite" />
+      </path>
+      <path stroke="url(#hd-light-silk2)" stroke-width="0.75" d="M 460 210 C 565 170, 705 230, 890 118">
+        <animate attributeName="d" values="M 460 210 C 565 170, 705 230, 890 118; M 460 185 C 575 225, 695 120, 890 155; M 460 210 C 565 170, 705 230, 890 118" dur="12s" begin="-7.5s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Editorial Eyebrow -->
+    <circle cx="40" cy="40" r="2.6" fill="#9e7b3b">
+      <animate attributeName="opacity" values="0.95;0.42;0.95" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <text x="53" y="43.5" class="mono" font-size="10.5" font-weight="500" fill="#57534e" letter-spacing="2.2">VIETNAM  ·  OPEN TO WORK</text>
+
+    <!-- Identity Typography -->
+    <text x="36" y="100" class="sans" font-size="37" font-weight="700" fill="#18181b" letter-spacing="-0.8">Nguyễn Quốc Hảo</text>
+    <text x="36" y="130" class="sans" font-size="15.5" font-weight="400" fill="#57534e" letter-spacing="0.1">Full-Stack Developer — Web, Mobile &amp; Backend Systems</text>
+
+    <!-- Minimal Hairline Divider inside Card -->
+    <line x1="36" y1="154" x2="528" y2="154" stroke="#e5e1d8" stroke-width="1" />
+
+    <!-- Core Stack Strip -->
+    <text x="36" y="180" class="sans" font-size="12.2" font-weight="500" fill="#3f3f46" letter-spacing="0.15"><tspan fill="#27272a">TypeScript</tspan><tspan fill="#9e7b3b">  ·  </tspan><tspan fill="#27272a">React</tspan><tspan fill="#9e7b3b">  ·  </tspan><tspan fill="#27272a">NestJS</tspan><tspan fill="#9e7b3b">  ·  </tspan><tspan fill="#27272a">Python</tspan><tspan fill="#9e7b3b">  ·  </tspan><tspan fill="#27272a">FastAPI</tspan><tspan fill="#9e7b3b">  ·  </tspan><tspan fill="#27272a">PHP</tspan><tspan fill="#9e7b3b">  ·  </tspan><tspan fill="#27272a">PostgreSQL</tspan><tspan fill="#9e7b3b">  ·  </tspan><tspan fill="#27272a">MySQL</tspan></text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="215" rx="12" fill="none" stroke="#e5e1d8" stroke-width="1" />
+</svg>

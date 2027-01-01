@@ -1,23 +1,59 @@
-<p align="center">
-  <img src="./assets/full-stack.svg" alt="Nguyễn Quốc Hảo — Full-Stack Developer" width="100%" />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-dark.svg" alt="Nguyễn Quốc Hảo — Full-Stack Developer" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+Final-year IT student and developer based in Vietnam, open to **Internship, Fresher, and Junior** opportunities in Full-Stack and Backend engineering. Focused on clean web and mobile interfaces, reliable server logic, and transactional databases.
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg" />
+    <img src="./assets/rule-dark.svg" alt="" width="100%" />
+  </picture>
+</div>
+
+### Capabilities & Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" alt="Frontend (React, TypeScript, Tailwind CSS, Capacitor), Backend (NestJS, FastAPI, PHP, REST APIs, AI/OCR/GIS), Databases (PostgreSQL, MySQL, MongoDB, SQL Server), Delivery (Git, Docker, Codemagic, TestFlight)" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg" />
+    <img src="./assets/rule-dark.svg" alt="" width="100%" />
+  </picture>
+</div>
+
+### Selected Work
+
+- **[Hotel-Manager](https://github.com/NePreby/Hotel-Manager)** — Room booking system and admin PMS with VNPay sandbox payments (`PHP`, `MySQL`, `MVC`).
+- **[Flow-Studio](https://github.com/NePreby/Flow-Studio)** — Web interface and CLI workflow runner for Google Flow (`Python`, `FastAPI`, `JavaScript`).
+- **[superteam-earn-mcp](https://github.com/NePreby/superteam-earn-mcp)** — Model Context Protocol server for searching bounties and drafting submissions (`TypeScript`, `MCP`).
+
+*During my internship, I also worked on PostgreSQL transactional booking, React + Capacitor mobile builds with Codemagic/TestFlight, OCR/eKYC extraction, EMR versioning, and GIS mapping.*
+
+### Contact
+
+<p>
+  <a href="mailto:nqh365@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-nqh365%40gmail.com-12141a?style=for-the-badge&logo=gmail&logoColor=d6b87c&labelColor=1c1e24" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-nqh365%40gmail.com-fafaf9?style=for-the-badge&logo=gmail&logoColor=9e7b3b&labelColor=efece6" />
+      <img src="https://img.shields.io/badge/Email-nqh365%40gmail.com-12141a?style=for-the-badge&logo=gmail&logoColor=d6b87c&labelColor=1c1e24" alt="Email nqh365@gmail.com" />
+    </picture>
+  </a>
 </p>
-
-I’m a final-year IT student in Vietnam building web and mobile apps with **TypeScript, React, and NestJS**. I’m open to **full-stack internships and junior developer roles**.
-
-[nqh365@gmail.com](mailto:nqh365@gmail.com)
-
-### Selected projects
-
-**[Hotel Manager](https://github.com/NePreby/Hotel-Manager)** &nbsp; `PHP` `MySQL`<br>
-I built a room booking system with VNPAY sandbox payments and a dashboard for managing reservations, room assignments, and housekeeping.
-
-**[Flow Studio](https://github.com/NePreby/Flow-Studio)** &nbsp; `Python` `FastAPI` `JavaScript`<br>
-Users can generate images and videos with Google Flow from a browser or the command line. The web app includes a gallery for browsing and downloading results.
-
-**[Solana transaction ordering](https://github.com/NePreby/solana-validator-ordering-research)** &nbsp; `Python` `Docker`<br>
-I compared how three Solana validator clients order transactions within a block. [Read the methods and findings](https://github.com/NePreby/solana-validator-ordering-research/blob/main/REPORT.md).
-
-### Internship highlights
-
-- Prevented double bookings on a mentoring platform with a conditional update in PostgreSQL. A single transaction reserves the time slot and debits the user’s wallet.
-- Helped build Android and iOS apps with React and Capacitor. Automated builds with Codemagic and distributed iOS betas through TestFlight.

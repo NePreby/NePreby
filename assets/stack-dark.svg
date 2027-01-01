@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 140" width="880" height="140" role="img" aria-label="Technical Stack Overview">
+  <defs>
+    <linearGradient id="st-dark-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d6b87c" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="st-dark-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d6b87c" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e7cf9d" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#d6b87c" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="st-dark-c1"><rect x="0.5" y="4.5" width="207" height="131" rx="10" /></clipPath>
+    <clipPath id="st-dark-c2"><rect x="224.5" y="4.5" width="207" height="131" rx="10" /></clipPath>
+    <clipPath id="st-dark-c3"><rect x="448.5" y="4.5" width="207" height="131" rx="10" /></clipPath>
+    <clipPath id="st-dark-c4"><rect x="672.5" y="4.5" width="207" height="131" rx="10" /></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g>
+    <g clip-path="url(#st-dark-c1)">
+      <rect x="0.5" y="4.5" width="207" height="131" rx="10" fill="#0d1117" />
+      <rect x="0.5" y="4.5" width="207" height="54" fill="url(#st-dark-glow)" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="0.0s" repeatCount="indefinite" />
+      </rect>
+      <rect x="34.0" y="4.5" width="140" height="1.5" fill="url(#st-dark-edge)" opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="0.0s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <rect x="0.5" y="4.5" width="207" height="131" rx="10" fill="none" stroke="#27272a" stroke-width="1" />
+    <text x="18.0" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4"><tspan fill="#d6b87c">01</tspan><tspan fill="#71717a" dx="8">FRONTEND</tspan></text>
+    <text x="18.0" y="66" class="sans" font-size="14.8" font-weight="600" fill="#fafafa">React · TypeScript</text>
+    <text x="18.0" y="92" class="sans" font-size="12" fill="#a1a1aa">Tailwind CSS &amp; Capacitor</text>
+    <text x="18.0" y="111" class="sans" font-size="12" fill="#71717a">Web &amp; Android / iOS Apps</text>
+  </g>
+  <g>
+    <g clip-path="url(#st-dark-c2)">
+      <rect x="224.5" y="4.5" width="207" height="131" rx="10" fill="#0d1117" />
+      <rect x="224.5" y="4.5" width="207" height="54" fill="url(#st-dark-glow)" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="2.5s" repeatCount="indefinite" />
+      </rect>
+      <rect x="258.0" y="4.5" width="140" height="1.5" fill="url(#st-dark-edge)" opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="2.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <rect x="224.5" y="4.5" width="207" height="131" rx="10" fill="none" stroke="#27272a" stroke-width="1" />
+    <text x="242.0" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4"><tspan fill="#d6b87c">02</tspan><tspan fill="#71717a" dx="8">BACKEND</tspan></text>
+    <text x="242.0" y="66" class="sans" font-size="14.8" font-weight="600" fill="#fafafa">NestJS · FastAPI · PHP</text>
+    <text x="242.0" y="92" class="sans" font-size="12" fill="#a1a1aa">REST APIs &amp; OOP MVC</text>
+    <text x="242.0" y="111" class="sans" font-size="12" fill="#71717a">AI, OCR/eKYC &amp; GIS</text>
+  </g>
+  <g>
+    <g clip-path="url(#st-dark-c3)">
+      <rect x="448.5" y="4.5" width="207" height="131" rx="10" fill="#0d1117" />
+      <rect x="448.5" y="4.5" width="207" height="54" fill="url(#st-dark-glow)" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="5.0s" repeatCount="indefinite" />
+      </rect>
+      <rect x="482.0" y="4.5" width="140" height="1.5" fill="url(#st-dark-edge)" opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="5.0s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <rect x="448.5" y="4.5" width="207" height="131" rx="10" fill="none" stroke="#27272a" stroke-width="1" />
+    <text x="466.0" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4"><tspan fill="#d6b87c">03</tspan><tspan fill="#71717a" dx="8">DATABASES</tspan></text>
+    <text x="466.0" y="66" class="sans" font-size="14.8" font-weight="600" fill="#fafafa">PostgreSQL · MySQL</text>
+    <text x="466.0" y="92" class="sans" font-size="12" fill="#a1a1aa">MongoDB &amp; SQL Server</text>
+    <text x="466.0" y="111" class="sans" font-size="12" fill="#71717a">Transactions &amp; Schema</text>
+  </g>
+  <g>
+    <g clip-path="url(#st-dark-c4)">
+      <rect x="672.5" y="4.5" width="207" height="131" rx="10" fill="#0d1117" />
+      <rect x="672.5" y="4.5" width="207" height="54" fill="url(#st-dark-glow)" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="7.5s" repeatCount="indefinite" />
+      </rect>
+      <rect x="706.0" y="4.5" width="140" height="1.5" fill="url(#st-dark-edge)" opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.14;0.35;1" dur="10s" begin="7.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <rect x="672.5" y="4.5" width="207" height="131" rx="10" fill="none" stroke="#27272a" stroke-width="1" />
+    <text x="690.0" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4"><tspan fill="#d6b87c">04</tspan><tspan fill="#71717a" dx="8">DELIVERY</tspan></text>
+    <text x="690.0" y="66" class="sans" font-size="14.8" font-weight="600" fill="#fafafa">Git · Docker</text>
+    <text x="690.0" y="92" class="sans" font-size="12" fill="#a1a1aa">Codemagic (APK / IPA)</text>
+    <text x="690.0" y="111" class="sans" font-size="12" fill="#71717a">TestFlight &amp; CLI Tooling</text>
+  </g>
+</svg>
