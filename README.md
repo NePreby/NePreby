@@ -4,7 +4,7 @@
 
 I’m a final-year IT student in Vietnam building web and mobile apps with **TypeScript, React, and NestJS**. I’m open to **full-stack internships and junior developer roles**.
 
-[nqh365@gmail.com](mailto:nqh365@gmail.com) &nbsp;·&nbsp; [Telegram](https://t.me/nepreby)
+[nqh365@gmail.com](mailto:nqh365@gmail.com)
 
 ### Selected projects
 
